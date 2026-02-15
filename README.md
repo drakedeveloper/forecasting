@@ -1,1 +1,1 @@
-# forecasting
+This project implements a next-day sales forecasting pipeline for a grocery chain. It aggregates transaction data to daily sales per store and product, fills missing days with zeros, and generates lag features, rolling statistics, and calendar features. A pipeline with one-hot encoding for categorical features and an SGDRegressor is used to predict next-day sales. The model is evaluated using MAE, MSE, and RMSE on a test set consisting of the last 60 days. Finally, it outputs a CSV file with predicted sales for each store and product for the next day.
